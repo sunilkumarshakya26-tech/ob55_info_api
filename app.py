@@ -34,7 +34,7 @@ MAIN_IV = b'6oyZDr22E3ychjM%'
 # JWT TOKEN API
 # =============================================
 
-JWT_API_BASE = "https://jwtapi-pi.vercel.app/token"   #JWT API BY Vivek kumar
+JWT_API_BASE = "https://jwtapi-pi.vercel.app/token"   #JWT API BY SUNIL
 
 # =============================================
 # ACCOUNTS FOR JWT
@@ -345,7 +345,7 @@ def get_full_info():
         return jsonify({"error": "Invalid UID"}), 400
 
     async def try_all_regions_parallel():
-        """BD, IND, BR — FULL MADE BY @Imnotrexy7 IF CHANGE ANY CREDIT == YOU ARE A GAY  ।"""
+        """BD, IND, BR — FULL MADE BY @SunilKumarShakya IF CHANGE ANY CREDIT == YOU ARE A GAY  ।"""
         tasks = []
         for region in REGION_PRIORITY:
             tasks.append(asyncio.create_task(GetAccountInformation(uid_int, region)))
@@ -468,7 +468,7 @@ def home():
         "endpoint": "/info?uid=UID",
         "example": "/info?uid=2084018498",
         "priority": "BD → IND → BR",
-        "credit": "@Imnotrexy7"
+        "credit": "@SunilKumarShakya"
     })
 
 @app.route('/status')
